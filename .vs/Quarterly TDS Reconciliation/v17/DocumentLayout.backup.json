@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Quarterly TDS Reconciliation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA8456B-5438-4E28-86BD-52C4C1237352}|Quarterly TDS Reconciliation\\Quarterly TDS Reconciliation.csproj|d:\\quarterly tds reconciliation\\quarterly tds reconciliation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA8456B-5438-4E28-86BD-52C4C1237352}|Quarterly TDS Reconciliation\\Quarterly TDS Reconciliation.csproj|solutionrelative:quarterly tds reconciliation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Quarterly TDS Reconciliation\\packages\\EPPlus.7.3.1\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:packages\\EPPlus.7.3.1\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "readme.txt",
+              "DocumentMoniker": "D:\\Quarterly TDS Reconciliation\\packages\\EPPlus.7.3.1\\readme.txt",
+              "RelativeDocumentMoniker": "packages\\EPPlus.7.3.1\\readme.txt",
+              "ToolTip": "D:\\Quarterly TDS Reconciliation\\packages\\EPPlus.7.3.1\\readme.txt",
+              "RelativeToolTip": "packages\\EPPlus.7.3.1\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-06T08:48:35.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Quarterly TDS Reconciliation\\Quarterly TDS Reconciliation\\Program.cs",
+              "RelativeDocumentMoniker": "Quarterly TDS Reconciliation\\Program.cs",
+              "ToolTip": "D:\\Quarterly TDS Reconciliation\\Quarterly TDS Reconciliation\\Program.cs",
+              "RelativeToolTip": "Quarterly TDS Reconciliation\\Program.cs",
+              "ViewState": "AgIAAJ8BAAAAAAAAAAApwKcBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T08:47:35.353Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

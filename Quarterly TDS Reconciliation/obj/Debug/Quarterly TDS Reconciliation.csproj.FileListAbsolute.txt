@@ -1,0 +1,24 @@
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\Quarterly TDS Reconciliation.exe.config
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\Quarterly TDS Reconciliation.exe
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\Quarterly TDS Reconciliation.pdb
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\EPPlus.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\EPPlus.Interfaces.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\EPPlus.System.Drawing.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Buffers.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Memory.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Numerics.Vectors.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\EPPlus.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Buffers.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Memory.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Numerics.Vectors.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.csproj.AssemblyReference.cache
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.csproj.CoreCompileInputs.cache
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterl.9EB91EBF.Up2Date
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.exe
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.pdb
+D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.exe.config
