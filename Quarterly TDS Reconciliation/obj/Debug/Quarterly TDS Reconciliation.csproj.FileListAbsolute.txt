@@ -21,4 +21,3 @@ D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly
 D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterl.9EB91EBF.Up2Date
 D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.exe
 D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.pdb
-D:\Quarterly TDS Reconciliation\Quarterly TDS Reconciliation\obj\Debug\Quarterly TDS Reconciliation.exe.config
